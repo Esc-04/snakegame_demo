@@ -120,7 +120,7 @@ const int turn_seq[4][3] = {
     { 0, 1, 3}, 
     { 1, 0, 2}  
 };
-/*
+
 struct stage {
 	int stage_num;
 	int sx = 9, sy = 16;
@@ -425,4 +425,4 @@ int main() {
             return 0;
         }
     }
-    */
+    
